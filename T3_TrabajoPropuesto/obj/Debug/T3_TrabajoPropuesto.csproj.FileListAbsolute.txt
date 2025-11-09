@@ -1,0 +1,8 @@
+C:\t3_TrabajoPropuesto\T3_TrabajoPropuesto\T3_TrabajoPropuesto\bin\Debug\T3_TrabajoPropuesto.exe.config
+C:\t3_TrabajoPropuesto\T3_TrabajoPropuesto\T3_TrabajoPropuesto\bin\Debug\T3_TrabajoPropuesto.exe
+C:\t3_TrabajoPropuesto\T3_TrabajoPropuesto\T3_TrabajoPropuesto\bin\Debug\T3_TrabajoPropuesto.pdb
+C:\t3_TrabajoPropuesto\T3_TrabajoPropuesto\T3_TrabajoPropuesto\obj\Debug\T3_TrabajoPropuesto.csproj.AssemblyReference.cache
+C:\t3_TrabajoPropuesto\T3_TrabajoPropuesto\T3_TrabajoPropuesto\obj\Debug\T3_TrabajoPropuesto.csproj.CoreCompileInputs.cache
+C:\t3_TrabajoPropuesto\T3_TrabajoPropuesto\T3_TrabajoPropuesto\obj\Debug\T3_TrabajoPropuesto.exe
+C:\t3_TrabajoPropuesto\T3_TrabajoPropuesto\T3_TrabajoPropuesto\obj\Debug\T3_TrabajoPropuesto.pdb
+C:\t3_TrabajoPropuesto\T3_TrabajoPropuesto\T3_TrabajoPropuesto\obj\Debug\T3_TrabajoPropuesto.exe.config

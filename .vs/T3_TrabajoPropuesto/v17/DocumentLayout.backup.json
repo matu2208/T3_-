@@ -1,0 +1,62 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\t3_TrabajoPropuesto\\T3_TrabajoPropuesto\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7F007459-23EF-4AD1-A886-992BD256103C}|T3_TrabajoPropuesto\\T3_TrabajoPropuesto.csproj|C:\\t3_TrabajoPropuesto\\T3_TrabajoPropuesto\\t3_trabajopropuesto\\libreria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F007459-23EF-4AD1-A886-992BD256103C}|T3_TrabajoPropuesto\\T3_TrabajoPropuesto.csproj|solutionrelative:t3_trabajopropuesto\\libreria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F007459-23EF-4AD1-A886-992BD256103C}|T3_TrabajoPropuesto\\T3_TrabajoPropuesto.csproj|c:\\t3_trabajopropuesto\\t3_trabajopropuesto\\t3_trabajopropuesto\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F007459-23EF-4AD1-A886-992BD256103C}|T3_TrabajoPropuesto\\T3_TrabajoPropuesto.csproj|solutionrelative:t3_trabajopropuesto\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Libreria.cs",
+              "DocumentMoniker": "C:\\t3_TrabajoPropuesto\\T3_TrabajoPropuesto\\T3_TrabajoPropuesto\\Libreria.cs",
+              "RelativeDocumentMoniker": "T3_TrabajoPropuesto\\Libreria.cs",
+              "ToolTip": "C:\\t3_TrabajoPropuesto\\T3_TrabajoPropuesto\\T3_TrabajoPropuesto\\Libreria.cs",
+              "RelativeToolTip": "T3_TrabajoPropuesto\\Libreria.cs",
+              "ViewState": "AgIAAKsAAAAAAAAAAAAAAN8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T01:50:56.568Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\t3_TrabajoPropuesto\\T3_TrabajoPropuesto\\T3_TrabajoPropuesto\\Program.cs",
+              "RelativeDocumentMoniker": "T3_TrabajoPropuesto\\Program.cs",
+              "ToolTip": "C:\\t3_TrabajoPropuesto\\T3_TrabajoPropuesto\\T3_TrabajoPropuesto\\Program.cs",
+              "RelativeToolTip": "T3_TrabajoPropuesto\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T01:45:35.294Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
